@@ -275,7 +275,7 @@
     "dataPrivacy": "Privacidad y protección de datos",
     "accessibility": "Accesibilidad",
     "termsAndConditions": "Términos y condiciones",
-    "feedback": "Servicio al cliente",
+    "feedback": "Centro de Ayuda y Preguntas Frecuentes",
     "warnings": "Alerta",
     "settings": "Configuración",
     "fmiServices": "Servicios del Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM)",
@@ -656,10 +656,17 @@
     "contactDetailsDescription": "nstituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM),  Calle 25 D No. 96 B - 70 Bogotá D.C. Código Postal: 110911"
   },
   "feedback": {
-    "title": "¡Gracias por ayudarnos a mejorar nuestros servicios!",
-    "body1": "Use el botón Enviar comentarios para darnos su opinión sobre la aplicación. El botón lo llevará al programa de correo electrónico de su teléfono celular.",
-    "body2": "Procesaremos todos los comentarios que recibamos, pero no podemos garantizar una respuesta personalizada.",
-    "sendFeedback": "Enviar comentarios",
+    "guideTitle": "Aprende a utilizar Ideam En Tu Mano",
+    "guideBody": "Esta guía te mostrará cómo consultar el pronóstico del tiempo y acceder a otros datos de interés.",
+    "guideButton": "ABC de Ideam En Tu Mano",
+    "rateTitle": "¿Te gustó nuestra aplicación?",
+    "rateBody": "Te invitamos a calificarla:",
+    "googlePlayButton": "Google Play Store",
+    "appStoreButton": "App Store",
+    "pqrsdfTitle": "Formulario de PQRSDF",
+    "pqrsdfBody": "¿Deseas presentar una petición, queja, reclamo, sugerencia o denuncia? Te invitamos a ingresar al formulario de nuestro sitio web.",
+    "pqrsdfButton": "Radicar PQRSDF",
+    "openLinkHint": "Abre el enlace fuera de la aplicación",
     "moveToHint": "Ir a su aplicación de correo"
   },
   "error": {

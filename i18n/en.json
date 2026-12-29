@@ -305,7 +305,7 @@
     "dataPrivacy": "Data privacy",
     "accessibility": "Accessibility",
     "termsAndConditions": "Terms of Use",
-    "feedback": "Give feedback",
+    "feedback": "Help Center and FAQ",
     "warnings": "Warnings",
     "settings": "Settings",
     "fmiServices": "Services of the Finnish Meteorological Institute",
@@ -701,10 +701,17 @@
     "contactDetailsDescription": "The Finnish Meteorological Institute\nPO Box 503\n00101 Helsinki"
   },
   "feedback": {
-    "title": "Thank you for helping us improve our services!",
-    "body1": "Use the Send feedback button to give us feedback on the application. The button will take you to your mobile phone’s email program.",
-    "body2": "We will process all feedback we receive but cannot guarantee a personal reply.",
-    "sendFeedback": "Send feedback",
+    "guideTitle": "Learn how to use Ideam En Tu Mano",
+    "guideBody": "This guide will show you how to check the weather forecast and access other useful information.",
+    "guideButton": "ABC of Ideam En Tu Mano",
+    "rateTitle": "Do you like our app?",
+    "rateBody": "We invite you to rate it:",
+    "googlePlayButton": "Google Play Store",
+    "appStoreButton": "App Store",
+    "pqrsdfTitle": "PQRSDF form",
+    "pqrsdfBody": "Would you like to submit a petition, complaint, claim, suggestion or report? We invite you to use the form on our website.",
+    "pqrsdfButton": "Submit PQRSDF",
+    "openLinkHint": "Opens the link outside the application",
     "moveToHint": "Move to your mail application"
   },
   "error": {
